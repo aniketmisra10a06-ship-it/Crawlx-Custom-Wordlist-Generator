@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2dd4bf"/></marker>
+<marker id="x" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#fb7185"/></marker></defs>
+<rect width="1200" height="520" fill="#0b1220"/>
+<text x="40" y="50" fill="#dbe7ff" font-size="26" font-weight="700">Staying polite and in scope</text>
+<text x="40" y="76" fill="#8aa0c4" font-size="14">Three independent guards decide whether a URL is ever fetched.</text>
+
+<circle cx="250" cy="260" r="150" fill="none" stroke="#22304a" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="250" y="130" text-anchor="middle" fill="#8aa0c4" font-size="12">example.com (start domain)</text>
+<g font-size="12" text-anchor="middle">
+<circle cx="250" cy="260" r="14" fill="#2dd4bf"/><text x="250" y="294" fill="#dbe7ff">/ (start)</text>
+<circle cx="190" cy="220" r="10" fill="#2dd4bf"/><text x="190" y="202" fill="#dbe7ff">/about</text>
+<circle cx="320" cy="210" r="10" fill="#2dd4bf"/><text x="320" y="192" fill="#dbe7ff">/products</text>
+<circle cx="180" cy="320" r="10" fill="#fbbf24"/><text x="180" y="340" fill="#fbbf24">/private</text>
+<circle cx="330" cy="330" r="10" fill="#2dd4bf"/><text x="340" y="352" fill="#dbe7ff">/blog/post</text>
+</g>
+<circle cx="520" cy="150" r="10" fill="#fb7185"/><text x="520" y="132" text-anchor="middle" fill="#fb7185" font-size="12">other-site.com</text>
+<g stroke="#2dd4bf" stroke-width="1.6" fill="none"><path d="M250 260 L190 220"/><path d="M250 260 L320 210"/><path d="M250 260 L330 330"/></g>
+<path d="M250 260 L180 320" stroke="#fbbf24" stroke-width="1.6" stroke-dasharray="4 4" fill="none"/>
+<path d="M250 260 L520 150" stroke="#fb7185" stroke-width="1.6" stroke-dasharray="4 4" fill="none" marker-end="url(#x)"/>
+
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="700" y="100" width="460" height="80" rx="10" fill="#111a2c" stroke="#2dd4bf"/>
+<text x="720" y="128" text-anchor="start" fill="#2dd4bf">① Scope</text>
+<text x="720" y="150" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">Same domain only, unless --include-subdomains.</text>
+<text x="720" y="168" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">other-site.com is never followed.</text>
+
+<rect x="700" y="195" width="460" height="80" rx="10" fill="#111a2c" stroke="#fbbf24"/>
+<text x="720" y="223" text-anchor="start" fill="#fbbf24">② robots.txt</text>
+<text x="720" y="245" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">Disallowed paths (e.g. /private/) are skipped</text>
+<text x="720" y="263" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">unless you pass --ignore-robots.</text>
+
+<rect x="700" y="290" width="460" height="80" rx="10" fill="#111a2c" stroke="#a78bfa"/>
+<text x="720" y="318" text-anchor="start" fill="#a78bfa">③ Rate limit + caps</text>
+<text x="720" y="340" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">--delay seconds between requests per host,</text>
+<text x="720" y="358" text-anchor="start" fill="#8aa0c4" font-size="12" font-weight="400">hard --max-pages and --depth ceilings.</text>
+</g>
+
+<rect x="40" y="410" width="1120" height="80" rx="12" fill="#111a2c" stroke="#22304a"/>
+<text x="64" y="438" fill="#dbe7ff" font-size="13" font-weight="700">Honest identification</text>
+<text x="64" y="460" fill="#8aa0c4" font-size="12">CrawlX sends a real User-Agent naming itself and a contact URL – it never spoofs a browser to get around blocks.</text>
+<text x="64" y="478" fill="#8aa0c4" font-size="12">It only ever requests pages the site serves to any visitor: no login bypass, no paywall bypass, no rate-limit evasion.</text>
+</svg>

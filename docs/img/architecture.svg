@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#60a5fa"/></marker></defs>
+<rect width="1240" height="560" fill="#0b1220"/>
+<text x="40" y="50" fill="#dbe7ff" font-size="26" font-weight="700">How CrawlX works – from a URL to a wordlist</text>
+<text x="40" y="76" fill="#8aa0c4" font-size="14">Every stage can be run on its own (crawl / extract / wordlist / report) or chained with `crawlx run`.</text>
+
+<g font-size="13" font-weight="700" text-anchor="middle">
+<rect x="40" y="130" width="140" height="90" rx="12" fill="#111a2c" stroke="#4b5d86" stroke-width="2"/>
+<text x="110" y="168" fill="#dbe7ff">Target site</text><text x="110" y="188" fill="#8aa0c4" font-size="11" font-weight="400">pages you're</text><text x="110" y="202" fill="#8aa0c4" font-size="11" font-weight="400">authorised to crawl</text>
+
+<rect x="220" y="110" width="190" height="130" rx="12" fill="#111a2c" stroke="#2dd4bf" stroke-width="2.5"/>
+<text x="315" y="142" fill="#2dd4bf">crawler.py</text>
+<text x="315" y="166" fill="#dbe7ff" font-size="11" font-weight="400">same-domain BFS</text>
+<text x="315" y="184" fill="#dbe7ff" font-size="11" font-weight="400">robots.txt + crawl-delay</text>
+<text x="315" y="202" fill="#dbe7ff" font-size="11" font-weight="400">depth / page caps</text>
+<text x="315" y="220" fill="#dbe7ff" font-size="11" font-weight="400">honest User-Agent</text>
+
+<rect x="450" y="90" width="210" height="170" rx="12" fill="#111a2c" stroke="#a78bfa" stroke-width="2.5"/>
+<text x="555" y="122" fill="#a78bfa">extract/ (BeautifulSoup)</text>
+<text x="555" y="148" fill="#dbe7ff" font-size="11" font-weight="400">clean text · headings · meta</text>
+<text x="555" y="166" fill="#dbe7ff" font-size="11" font-weight="400">JSON-LD (Person/Product/Org)</text>
+<text x="555" y="184" fill="#dbe7ff" font-size="11" font-weight="400">names · products · dates</text>
+<text x="555" y="202" fill="#dbe7ff" font-size="11" font-weight="400">org names · terminology</text>
+<text x="555" y="226" fill="#fbbf24" font-size="11" font-weight="400">frequency-ranked keywords</text>
+
+<rect x="700" y="110" width="190" height="130" rx="12" fill="#111a2c" stroke="#fbbf24" stroke-width="2.5"/>
+<text x="795" y="142" fill="#fbbf24">mutate.py</text>
+<text x="795" y="166" fill="#dbe7ff" font-size="11" font-weight="400">case · leetspeak</text>
+<text x="795" y="184" fill="#dbe7ff" font-size="11" font-weight="400">year / number suffixes</text>
+<text x="795" y="202" fill="#dbe7ff" font-size="11" font-weight="400">joins · acronyms</text>
+<text x="795" y="220" fill="#dbe7ff" font-size="11" font-weight="400">nearby-word combos</text>
+
+<rect x="930" y="130" width="140" height="90" rx="12" fill="#111a2c" stroke="#fb7185" stroke-width="2"/>
+<text x="1000" y="162" fill="#fb7185">wordlist.txt</text><text x="1000" y="184" fill="#8aa0c4" font-size="11" font-weight="400">ranked, deduped,</text><text x="1000" y="200" fill="#8aa0c4" font-size="11" font-weight="400">length-filtered</text>
+</g>
+<g stroke="#60a5fa" stroke-width="2.5" fill="none">
+<path d="M180 175 H218" marker-end="url(#a)"/><path d="M410 175 H448" marker-end="url(#a)"/>
+<path d="M660 175 H698" marker-end="url(#a)"/><path d="M890 175 H928" marker-end="url(#a)"/>
+</g>
+
+<rect x="450" y="300" width="210" height="80" rx="12" fill="#111a2c" stroke="#60a5fa" stroke-width="2"/>
+<text x="555" y="332" text-anchor="middle" fill="#60a5fa" font-size="13" font-weight="700">report/index.html</text>
+<text x="555" y="354" text-anchor="middle" fill="#8aa0c4" font-size="11">charts + top findings</text>
+<path d="M555 260 V298" stroke="#60a5fa" stroke-width="2" fill="none" marker-end="url(#a)"/>
+
+<rect x="40" y="420" width="1160" height="110" rx="12" fill="#111a2c" stroke="#22304a"/>
+<text x="64" y="450" fill="#dbe7ff" font-size="14" font-weight="700">Why this works as a wordlist source</text>
+<text x="64" y="476" fill="#8aa0c4" font-size="12">People reuse what's around them: a company's product names, a founder's name, the year it was founded, internal</text>
+<text x="64" y="496" fill="#8aa0c4" font-size="12">jargon on its blog. CrawlX mines exactly that vocabulary instead of guessing from a generic dictionary –</text>
+<text x="64" y="516" fill="#8aa0c4" font-size="12">the same idea behind tools like CeWL, applied with structured-data-aware extraction and a mutation layer.</text>
+</svg>

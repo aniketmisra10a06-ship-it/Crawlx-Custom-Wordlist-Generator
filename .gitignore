@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# runtime output – never commit
+.crawlx/
+pages.json
+entities.json
+wordlist.txt
+crawlx-output/
+crawlx-demo-output/
+report/
+*.log
+.DS_Store

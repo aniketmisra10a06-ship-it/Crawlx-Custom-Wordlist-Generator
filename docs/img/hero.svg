@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 380" font-family="DejaVu Sans, Arial, sans-serif">
+<defs><radialGradient id="g" cx="80%" cy="50%" r="80%"><stop offset="0" stop-color="#12304a"/><stop offset="1" stop-color="#0b1220"/></radialGradient></defs>
+<rect width="1280" height="380" fill="url(#g)"/>
+<g fill="none" stroke="#2dd4bf" stroke-width="2.4" opacity=".85">
+<circle cx="1080" cy="190" r="46"/><circle cx="1080" cy="190" r="80"/><circle cx="1080" cy="190" r="114"/>
+<path d="M1080 76 V36 M1080 304 V344 M966 190 H926 M1194 190 H1234" stroke-width="3"/>
+</g>
+<circle cx="1080" cy="190" r="10" fill="#2dd4bf"/>
+<g fill="#fbbf24"><circle cx="1037" cy="150" r="5"/><circle cx="1123" cy="150" r="5"/><circle cx="1037" cy="230" r="5"/><circle cx="1123" cy="230" r="5"/></g>
+<text x="80" y="190" fill="#f1f6ff" font-size="84" font-weight="800">Crawl<tspan fill="#2dd4bf">X</tspan></text>
+<text x="84" y="240" fill="#a9bbd9" font-size="26">A targeted wordlist generator built from a site's own words</text>
+<g font-size="16" font-weight="700" text-anchor="middle">
+<rect x="84" y="272" width="150" height="36" rx="18" fill="#12263a" stroke="#2dd4bf"/><text x="159" y="295" fill="#2dd4bf">BeautifulSoup</text>
+<rect x="246" y="272" width="110" height="36" rx="18" fill="#12263a" stroke="#a78bfa"/><text x="301" y="295" fill="#a78bfa">requests</text>
+<rect x="368" y="272" width="150" height="36" rx="18" fill="#12263a" stroke="#fbbf24"/><text x="443" y="295" fill="#fbbf24">robots.txt aware</text>
+<rect x="530" y="272" width="130" height="36" rx="18" fill="#12263a" stroke="#60a5fa"/><text x="595" y="295" fill="#60a5fa">matplotlib</text>
+<rect x="672" y="272" width="150" height="36" rx="18" fill="#12263a" stroke="#fb7185"/><text x="747" y="295" fill="#fb7185">mutation engine</text>
+</g>
+</svg>
